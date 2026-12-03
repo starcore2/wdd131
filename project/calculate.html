@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potion Tutorial Home Page</title>
+    <meta name="author" content="William Zacher">
+    <meta name="description" content="The home page to help people navigate the site and a quick tutorial start.">
+    <link rel="stylesheet" href="styles/basic.css">
+    <script defer src="scripts/getdates.js"></script>
+    <script defer src="scripts/solve-potion.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>
+            Potion Making Guide.
+        </h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="calculate.html">Calculate</a>
+            <a href="farm.html">Farm Setup</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>
+                Select a potion and how many
+            </h2>
+            <form action="result.html" method="get">
+                <div class="form-section">
+                    <label for="potion-choice">
+                        <h3>
+                            Pick a potion.
+                        </h3>
+                    </label>
+                    <select name="potion-choice" id="potion-choice" required>
+                        <option value="" disabled selected>Please Choose an Potion</option>
+                    </select>
+                </div>
+                <div class="form-section">
+                    <h3>
+                        Do you want to increase duration or power of potion if valid
+                    </h3>
+                    <label>
+                        <input type="radio" name="potion-boost" value="default-boost" id="default-boost" checked> No
+                        Power/Duration Increase
+                    </label>
+                    <label>
+                        <input type="radio" name="potion-boost" value="power" id="power"> Increase Power
+                    </label>
+                    <label>
+                        <input type="radio" name="potion-boost" value="duration" id="duration"> Increase Duration
+                    </label>
+                </div>
+                <div class="form-section">
+                    <h3>Make it a normal potions, splash potions, lingering potions, or tipped arrow?</h3>
+                    <label>
+                        <input type="radio" name="potion-type" value="default-type" id="default-type" checked> Normal
+                        Potions
+                    </label>
+                    <label>
+                        <input type="radio" name="potion-type" value="splash" id="splash"> Splash Potions
+                    </label>
+                    <label>
+                        <input type="radio" name="potion-type" value="lingering" id="lingering"> Lingering Potions
+                    </label>
+                    <label>
+                        <input type="radio" name="potion-type" value="tipped" id="tipped"> Tipped Arrows
+                    </label>
+                </div>
+                <div class="form-section">
+                    <label for="quantity-of-potions">
+                        <h3>How many potions</h3>
+                    </label>
+                    <input type="number" name="quantity-of-potions" id="quantity-of-potions" required min="1"
+                        max="100000">
+                </div>
+                <div class="form-section">
+                    <input type="submit" value="Solve for Potion">
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>©<span id="current-year"></span> - William Zacher - United States of America</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>

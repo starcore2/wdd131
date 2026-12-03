@@ -7,13 +7,14 @@
 
 :root {
     --base-color-background: white;
+    --slight-color-empass: rgb(247, 255, 245);
     --base-color-text: rgb(26, 12, 0);
     --alt-color-background: green;
     --alt-color-text: white;
     --accent-color: #3F76E4;
     --font-family-normal: Arial, Helvetica, sans-serif;
     --font-family-fancy: "Press Start 2P", 'Courier New', Courier, monospace;
-
+    --default-border: 1px solid var(--accent-color);
 }
 
 * {
@@ -65,13 +66,20 @@
 
 .card p {
     border-radius: 0px 0px 8px 8px;
-    border-bottom: 1px solid black;
+    border-bottom: var(--default-border)
 }
 
 body {
     max-width: 1200px;
     margin: auto auto;
     background-color: var(--base-color-text);
+}
+
+main,
+header,
+footer {
+    margin-bottom: 16px;
+    border-radius: 2px;
 }
 
 header,
@@ -81,15 +89,47 @@ footer {
     padding: 16px;
 }
 
+header h1,
+footer {
+    text-align: center;
+}
+
+header nav {
+    display: flex;
+    flex-flow: column;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    background-color: var(--accent-color);
+    color: var(--alt-color-text);
+    padding: 20px;
+    border-radius: 4px;
+}
+
+a:hover {
+    background-color: var(--base-color-text);
+    cursor: pointer;
+}
+
+
 h1,
-h2 {
+h2,
+h3 {
     font-family: var(--font-family-fancy);
 }
 
-h3 {
-    border-top: 1px solid black;
+.form-section {
+    margin-bottom: 20px;
+}
+
+.card-holder div h3 {
+    border-top: var(--default-border);
     padding-bottom: 8px;
 }
+
+
 
 main h2 {
     color: var(--alt-color-background);
@@ -104,6 +144,17 @@ main {
 
 }
 
+label {
+    display: block;
+}
+
+section {
+    margin-bottom: 20px;
+    background-color: var(--slight-color-empass);
+    border-radius: 16px;
+    padding: 8px;
+}
+
 main article {
     margin-bottom: 16px;
 }
@@ -111,3 +162,46 @@ main article {
 .wireframe-img {
     background-color: black;
 }
+
+input[type="submit"] {
+
+    padding: 10px 20px;
+    background-color: var(--accent-color);
+    color: var(--base-color-background);
+    border-radius: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--base-color-text);
+    cursor: pointer;
+}
+
+/* 
+If the input is disabled 
+add a 
+text-decoration: line-through;
+*/
+
+/* All of the above should be for small. */
+/* The below should start considering different screen sizes. */
+
+/* Medium */
+@media screen and (min-width: 500px) {
+    header nav {
+        display: block;
+        text-align: end;
+    }
+
+    a {
+        padding: 5px 16px;
+        margin: 10px 0px;
+    }
+
+    main p {
+        max-width: 800px;
+    }
+}
+
+/* Large */
+
+@media screen and (min-width: 1200px) {}
