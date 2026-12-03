@@ -101,11 +101,29 @@ header nav {
 }
 
 a {
+    display: none;
     text-decoration: none;
     background-color: var(--accent-color);
     color: var(--alt-color-text);
     padding: 20px;
     border-radius: 4px;
+}
+
+#menu {
+    padding: 8px;
+    width: 100%;
+}
+
+#menu::before {
+    content: "☰";
+}
+
+#menu.open::before {
+    content: "✕"
+}
+
+.open a {
+    display: block;
 }
 
 a:hover {
@@ -118,6 +136,10 @@ h1,
 h2,
 h3 {
     font-family: var(--font-family-fancy);
+}
+
+p {
+    margin-bottom: 16px;
 }
 
 .form-section {
@@ -176,6 +198,24 @@ input[type="submit"]:hover {
     cursor: pointer;
 }
 
+img {
+    border-radius: 8px;
+    width: 100%;
+    max-width: fit-content;
+}
+
+.float-right {
+    float: right;
+}
+
+.float-left {
+    float: left;
+}
+
+.hidden {
+    display: none;
+}
+
 /* 
 If the input is disabled 
 add a 
@@ -195,10 +235,15 @@ text-decoration: line-through;
     a {
         padding: 5px 16px;
         margin: 10px 0px;
+        display: inline;
     }
 
     main p {
         max-width: 800px;
+    }
+
+    #menu {
+        display: none;
     }
 }
 

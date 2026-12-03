@@ -9,6 +9,7 @@
     <meta name="description" content="The home page to help people navigate the site and a quick tutorial start.">
     <link rel="stylesheet" href="styles/basic.css">
     <script defer src="scripts/getdates.js"></script>
+    <script defer src="scripts/burger.js"></script>
 </head>
 
 <body>
@@ -16,7 +17,9 @@
         <h1>
             Potion Making Guide.
         </h1>
-        <nav>
+        <button id="menu">
+        </button>
+        <nav id="hamburger">
             <a href="index.html">Home</a>
             <a href="calculate.html">Calculate</a>
             <a href="farm.html">Farm Setup</a>
@@ -27,43 +30,111 @@
             <h2>
                 To get started with potions.
             </h2>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio libero nobis dolorum veritatis laudantium
-                ducimus architecto autem error distinctio quia nam enim necessitatibus odit eveniet corporis excepturi
-                ex, sequi quo provident aut deserunt perferendis tempora! Sint quod, vero facere ex magnam nam doloribus
-                consequatur. Tempora fugiat beatae nisi, voluptatum vero ipsum laudantium mollitia aliquam culpa facilis
-                quam odio recusandae natus unde pariatur tempore voluptate iusto fuga fugit numquam ducimus in.
-                Molestias veritatis quasi dignissimos ipsam explicabo, nostrum numquam tenetur, adipisci sint odio ea
-                vel voluptatem similique nihil repellendus aliquid. Odio sequi rerum fugit. Rem vero ipsa suscipit ea,
-                maiores culpa a possimus reprehenderit repudiandae neque deserunt accusamus fuga? Quo, at quia! Ducimus
-                libero sunt nulla non dignissimos accusamus deserunt? Enim adipisci molestiae aspernatur culpa repellat,
-                quis autem earum accusamus nemo explicabo voluptate a! Suscipit explicabo, harum soluta voluptatum unde
-                ullam, sed eaque, quidem facere quo adipisci? Animi obcaecati tenetur perspiciatis aspernatur voluptates
-                sequi consectetur omnis atque porro assumenda maiores doloribus beatae reprehenderit delectus optio
-                molestias saepe, nobis a placeat iste? Dolorem dolorum, tempore cupiditate ab est rerum pariatur debitis
-                illum atque, totam maiores quas ducimus facilis, magni velit accusantium soluta? Mollitia, nesciunt
-                delectus maxime sapiente autem eius veniam dolores iusto!</p>
+            <p>Note: This tutorial is for version 26.3 java edition. Some mechanics are similar between java and bedrock
+                editions and I'll point out any differences, but in the future, it's possible potion does get an
+                overhaul in a future version which is why this disclaimer is here. Previous versions should work similar
+                with some mission effects.</p>
+            <img src="images/craft-brewing-stand.webp" alt="the crafting recipe for a brewing stand." loading="lazy"
+                class="float-right">
+            <p>Hello, so you want to know how to make Minecraft Potions. A major fact key fact is potions are post
+                Nether. You are going to need two major things. The first object you will need is a brewing stand. You
+                can find them in the Overworld in Villages, Witch huts, or craft them. The crafting recipe will require
+                a blaze rod and three cobble stone under the blaze rod.</p>
+            <img src="images/brewing-stand.jpg" alt="a brewing stand placed in the world." loading="lazy"
+                class="float-left">
+            <p>Once you enter the Nether, you will need to find a Nether fortress. The things you want to get is blaze
+                rods from blazes, nether warts, and some soul sand to grow the nether warts. There are a few other
+                ingredients you can get from the Nether for for more potions but first I want to set up a basic brewing
+                set up.</p>
+            <p>So once you got the things from the nether. The next step you should take is getting a water source of
+                any kind, some glass bottles (smelt sand into glass and make glass bottles), and a potion ingredient.
+                Sugar from sugarcane or convert the blaze rods into blaze powder would work.
+            </p>
+            <p>If you take a look at the brewing menu.
+                There is room for three bottles. So you can make three potions at a time. There is nothing stopping you
+                from just making one potion but it will consume the same amount of ingredients if you make one or three
+                potions at a time.</p>
+            <img src="images/brew-menu.webp"
+                alt="The brewing stand menu showing three slots for bottles, a blaze powder icon for fuel, and a slot for the ingredient."
+                loading="lazy">
+            <ol>
+                <li>Click the bottles on a water source to get water bottles</li>
+                <li>Click the brewing stand to enter the brewing menu</li>
+                <li>Drop the bottles of water into the bottle slots</li>
+                <li>Place a blaze powder into the fuel slot</li>
+                <li>Place a nether wart into the ingredient slot</li>
+                <li>wait for it to brew into an awkward potion</li>
+                <li>Then finally the ingredient of either blaze powder or sugar</li>
+                <li>Wait for it to brew</li>
+                <li>Collect your Potion of Strength/Speed</li>
+            </ol>
+            <p>Congratulations you have made potions.</p>
         </section>
         <section>
             <h2>
-                Advanced potion mechaincs
+                A bit deeper into potions.
             </h2>
             <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed provident molestiae ullam quo itaque
-                maxime, optio veniam. Facere optio iusto culpa maxime odio recusandae vitae dolor debitis nostrum ut,
-                tempore minima, officia possimus ullam dolorem, laboriosam voluptatibus commodi tenetur! Ad veritatis ab
-                nobis incidunt accusamus architecto sequi expedita magnam magni saepe sed quibusdam error, illum
-                dignissimos consequuntur esse laborum. Aperiam eveniet quibusdam quod ipsum quos voluptate in, saepe
-                fugiat odit sapiente et dolores dolor rerum repellat deserunt voluptatum ducimus temporibus eum atque
-                reiciendis mollitia soluta! Nostrum velit veniam explicabo aliquid dolores. Porro reiciendis nam
-                repudiandae quidem sit eligendi quos fugit, quisquam officia optio libero. Placeat, laborum.
-                Exercitationem recusandae ullam molestiae! Dolorum ipsa quam minus inventore distinctio. Voluptate
-                eveniet doloremque error repellat dolore eligendi, exercitationem voluptas assumenda ex! Quo itaque fuga
-                eos est officia veritatis in quis inventore autem placeat? Hic dicta quis quasi? Eos maxime quam ab,
-                blanditiis saepe error mollitia consequuntur fugiat commodi cum, corrupti eligendi recusandae! Nam
-                deleniti dignissimos minima expedita sunt, unde, nemo ducimus rem vero non repudiandae numquam aut,
-                laboriosam itaque atque iste modi quos architecto amet? Mollitia, et amet aliquam fuga voluptatum
-                officia culpa. Repellendus dolor nulla numquam vero beatae consectetur deleniti, in unde corporis!
+                Now after the intro, it should be clear that potions require a few steps. Most potions to make will
+                require an awkward potion. One ingredient that does something different is called the fermented spider
+                eye. This ingredient is special in the sense of it can directly brew into a weakness potion without
+                needing an awkward potion. And it tends to corrupt other potions into a different effect. Not all
+                potions can be corrupted by fermented spider eye but it is a notable exception
             </p>
+            <p>
+                Now for potion modifiers. The potion modifier ingredients are redstone which increases duration of
+                potions, glowstone which intensify potion to a stronger variant at the cost of time, gunpowder which
+                turns normal potions into splash potions, and finally dragon's breath which converts splash potions to
+                lingering potions.
+            </p>
+            <p>Potions can be incredibly powerful in the right circumstances but the major downside of potions is the
+                take an full inventory slot. When you only have 36 inventory slots, that's not a lot of slots. Some fun
+                facts is that resistance five means you have 100% resistance to damage. Because each tier of resistance
+                means 20%(x) where x is each tier of resistance. Night vision is probably the potion you want a lot of
+                for night vision is very nice.</p>
+            <p>Currently there are twenty brewable potions with effects. I'll list them out and if they can be modified.
+                To farm the ingredients, take a look at the farm page.
+            </p>
+            <ul>
+                <li>Awkward potion. A nether wart into water bottle. The base for many potions.</li>
+                <li>Swiftness, can be boosted with glowstone and redstone, is crafted by sugar into awkward potion</li>
+                <li>Slowness, can be boosted with glowstone and redstone, is crafted by corrupting a potion of swiftness
+                    or leaping with a fermented spider eye</li>
+                <li>Leaping, can be boosted with glowstone and redstone, is crafted by rabbit's foot into awkward potion
+                </li>
+                <li>Strength, can be boosted with glowstone and redstone, is crafted by blaze powder int awkward potion
+                </li>
+                <li>Weakness, can only be boosted with redstone, is crafted with fermented spider eye into water bottle
+                </li>
+                <li>Healing, Instantly heals you, can only be boosted with glowstone, is crafted with glistering melon
+                    slice into awkward potion.</li>
+                <li>Harming, instantly damages you, can only be boosted with glowstone, is a corrupted potion of healing
+                    or poison with fermented spider eye</li>
+                <li>Poison, deals non lethal damage over time, can be boosted with glowstone or redstone, is crafted
+                    with a regular spider eye into awkward potion</li>
+                <li>Regeneration, Healing over time, can be boosted with glowstone or redstone, is crafted with a ghast
+                    tear into awkward potion.</li>
+                <li>Fire Resistance, good for killing blazes, can be only boosted with redstone, is crafted with magma
+                    cream into awkward potion</li>
+                <li>Water Breathing, can only be boosted with redstone, is crafted with a puffer fish into awkward
+                    potion</li>
+                <li>Night Vision, can only boosted with redstone, is crafted with golden carrot into awkward potion</li>
+                <li>Night Vision, can only boosted with redstone, is corrupted night vision with fermented spider eye
+                </li>
+                <li>Turtle Master, gives you slowness and incredible resistance (resistance 4 is 80% damage reduction),
+                    can be boosted with glowstone or redstone, is crafted with into awkward potion</li>
+                <li>Slow Falling, can only boosted with redstone, is crafted with phantom membrane into awkward potion
+                </li>
+                <li>Wind Charging, release a burst of wind on death, is crafted with breeze rod into awkward potion</li>
+                <li>Weaving, move faster through cobwebs and spawn cobwebs on death, is crafted with cobweb into awkward
+                    potion</li>
+                <li>Oozing, spawn slimes on death, is crafted with slime block into awkward potion</li>
+                <li>Infestation, when hurt spawn silverfish at a 10% chance, is crafted with stone into awkward potion
+                </li>
+                <li>Freezing, take freezing damage, can be only boosted with redstone, is crafted with ice ball into
+                    awkward potion</li>
+
+            </ul>
         </section>
     </main>
     <footer>
@@ -71,4 +142,5 @@
         <p id="lastModified"></p>
     </footer>
 </body>
+
 </html>
