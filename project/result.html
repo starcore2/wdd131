@@ -9,6 +9,8 @@
     <meta name="description" content="The home page to help people navigate the site and a quick tutorial start.">
     <link rel="stylesheet" href="styles/basic.css">
     <script defer src="scripts/getdates.js"></script>
+    <script defer src="scripts/burger.js"></script>
+    <script defer src="scripts/solve-potion.js"></script>
 </head>
 
 <body>
@@ -16,7 +18,9 @@
         <h1>
             Potion Making Guide.
         </h1>
-        <nav>
+        <button id="menu">
+        </button>
+        <nav id="hamburger">
             <a href="index.html">Home</a>
             <a href="calculate.html">Calculate</a>
             <a href="farm.html">Farm Setup</a>
@@ -28,11 +32,9 @@
                 <h2>
                     Result Page
                 </h2>
-                <p>
-                    N/A
-                    Some form of flow chart with imgs to show the steps needed.
-                    Only show result if result is result.
-                </p>
+                <div id="show-results">
+                    
+                </div>
             </div>
             <a href="calculate.html">Back to Calculation Page</a>
         </section>

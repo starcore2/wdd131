@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="styles/basic.css">
     <script defer src="scripts/getdates.js"></script>
     <script defer src="scripts/solve-potion.js"></script>
+    <script defer src="scripts/burger.js"></script>
 </head>
 
 <body>
@@ -17,7 +18,9 @@
         <h1>
             Potion Making Guide.
         </h1>
-        <nav>
+        <button id="menu">
+        </button>
+        <nav id="hamburger">
             <a href="index.html">Home</a>
             <a href="calculate.html">Calculate</a>
             <a href="farm.html">Farm Setup</a>
@@ -67,7 +70,8 @@
                         <input type="radio" name="potion-type" value="lingering" id="lingering"> Lingering Potions
                     </label>
                     <label>
-                        <input type="radio" name="potion-type" value="tipped" id="tipped"> Tipped Arrows
+                        <input type="radio" name="potion-type" value="tipped" id="tipped"> Tipped Arrows (Made in
+                        batches of eight)
                     </label>
                 </div>
                 <div class="form-section">
@@ -78,12 +82,12 @@
                         max="100000">
                 </div>
                 <div class="form-section">
-                    <input type="submit" value="Solve for Potion">
+                    <input type="submit" value="Solve for Potion" id="solve-button">
                 </div>
             </form>
         </section>
         <section>
-            <a href="result.html" class="hidden">Return to previous solution</a>
+            <a href="result.html" class="hidden">Return to previous solution </a>
         </section>
     </main>
     <footer>

@@ -216,6 +216,14 @@ img {
     display: none;
 }
 
+.strikethrough {
+    text-decoration: line-through;
+}
+
+.no-margin {
+    margin: 0;
+}
+
 /* 
 If the input is disabled 
 add a 
